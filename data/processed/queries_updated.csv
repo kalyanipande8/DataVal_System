@@ -1,0 +1,5 @@
+RuleID,SubjectID,Column,Value,Message,Severity,DateRaised,Status,ResolutionTime
+VAL001,102,SystolicBP,190,Systolic BP exceeds safety limit (180 mmHg),High,2025-12-18,Open,
+VAL002,103,HeartRate,-5,Heart Rate must be positive,Critical,2025-12-18,Open,
+VAL003,104,VisitDate,NaT,Visit Date is missing,Medium,2025-12-18,Closed,4.0
+VAL004,105,Temperature,40.5,Temperature indicates high fever (> 40.0 C),Medium,2025-12-18,Closed,4.0

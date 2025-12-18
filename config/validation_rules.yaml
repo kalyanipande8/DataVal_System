@@ -1,0 +1,28 @@
+rules:
+  - id: "VAL001"
+    column: "SystolicBP"
+    condition: "x <= 180"
+    severity: "High"
+    message: "Systolic BP exceeds safety limit (180 mmHg)"
+    therapeutic_area: "All"
+
+  - id: "VAL002"
+    column: "HeartRate"
+    condition: "x > 0"
+    severity: "Critical"
+    message: "Heart Rate must be positive"
+    therapeutic_area: "All"
+
+  - id: "VAL003"
+    column: "VisitDate"
+    condition: "pd.notna(x)"
+    severity: "Medium"
+    message: "Visit Date is missing"
+    therapeutic_area: "All"
+
+  - id: "VAL004"
+    column: "Temperature"
+    condition: "x <= 40.0"
+    severity: "Medium"
+    message: "Temperature indicates high fever (> 40.0 C)"
+    therapeutic_area: "Oncology"
